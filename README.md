@@ -2,6 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
+> [!WARNING]
+> **This repository is deprecated and superseded by [airium/local-llm-airified](https://github.com/airium/local-llm-airified).**
+>
+> All `llama.cpp` patches, helper tools, and the Qwen3.8-27B route have been migrated into the unified multi-engine repository under [`engines/llama-cpp/`](https://github.com/airium/local-llm-airified/tree/main/engines/llama-cpp) and [`routes/qwen3.8-27b-sm75-2gpu-tp2-llamacpp/`](https://github.com/airium/local-llm-airified/tree/main/routes/qwen3.8-27b-sm75-2gpu-tp2-llamacpp). No further updates will be made here.
+
 A llama.cpp-based local inference runtime with targeted implementation optimizations, tuned deployment profiles, and automatic GPU/RAM/disk prefix reuse.
 
 The validated profile runs **Qwen3.8-27B** on **two NVLink-connected RTX 2080 Ti 22-GiB cards**, balancing quality (approx. 8-bit weights/KV), full 256K context, DFlash2 decoding, and vision. Configuration and measurements below refer to this setup.

@@ -2,6 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
+> [!WARNING]
+> **本仓库已弃用，由 [airium/local-llm-airified](https://github.com/airium/local-llm-airified) 取代。**
+>
+> 所有 `llama.cpp` 补丁、辅助工具及 Qwen3.8-27B 路由均已迁移至统一多引擎仓库的 [`engines/llama-cpp/`](https://github.com/airium/local-llm-airified/tree/main/engines/llama-cpp) 与 [`routes/qwen3.8-27b-sm75-2gpu-tp2-llamacpp/`](https://github.com/airium/local-llm-airified/tree/main/routes/qwen3.8-27b-sm75-2gpu-tp2-llamacpp)。本仓库不再更新。
+
 基于 llama.cpp 的本地推理运行时，包含针对性的实现优化、调优配置及 GPU／内存／磁盘自动前缀复用。
 
 已验证配置：**两张通过 NVLink 连接的 RTX 2080 Ti 22 GiB 显卡**运行 **Qwen3.8-27B**，兼顾质量（约 8 位权重/KV）、完整 256K 上下文、DFlash2 解码和图像输入。下文配置与实测数据均针对这一部署。
